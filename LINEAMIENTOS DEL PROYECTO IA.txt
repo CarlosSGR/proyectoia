@@ -1,0 +1,30 @@
+LINEAMIENTOS DEL PROYECTO
+
+Para la presentación del proyecto, el desarrollo debe estar basado en el uso de enfoque de la inteligencia artificiales, tales como la solución en espacios de problemas, sistemas expertos, agentes, o en algún tema de interés de la IA (Que no sea enfocada al ML).
+El proyecto debe estar enfocado para que cualquier persona pueda hacer uso del mismo, ya sea como aplicación, repositorio, página web, etc...
+
+----------------------------------------------------------------------------------------
+EL DOCUMENTO
+Presentar un informe en formato libre acerca de los objetivos planteados y el proceso de implementación de su proyecto, como surgió?, que tecnologías usó?, esta cubriendo alguna necesidad? Hacia que enfoque esta aplicado? Se logró todo el cometido del proyecto propuesto?, etc...
+
+Al final mencionar un apartado de conclusiones, donde mencionarán los aprendizajes obtenidos en el desarrollo del proyecto, limitaciones que tuvo mientras lo realizaba, reflexiones y posibles mejoras o futuros trabajos que podrían realizarse a partir del proyecto propuesto.
+---------------------------------------------------------------------------------------
+LA PRESENTACIÓN
+Una vez hayan finalizado su proyecto, tienen que hacer una presentación de 12 a 15 minutos exclusivamente para la sustentación de su proyecto, en caso de pruebas del funcionamiento, tendrán de 1 a 5 minutos adicionales. La presentación debe explicar el procedimiento realizado, el porqué lo realizaron, gráficas, resultados, etc... En si, basarse en el desarrollo general, tratar de que su exposición sea mas gráfica y menos textual.
+-----------------------------------------------------------------------------------------
+LA CALIFICACIÓN
+Para llevar a cabo la calificación de la solución de su proyecto, se basará en las siguientes rúbricas:
+
+1. Calidad del proyecto
+	- Dificultad del proyecto
+	- Calidad visual del proyecto
+	- Calidad técnica del proyecto, el código debe de estar documentado (sin emojis), el 	código debe tener su correcta identación.
+	
+2. Calidad de la documentación
+	- Documentación realizada por ustedes que cumpla los criterios de "EL DOCUMENTO".
+	- Referencias bibliográficas, incluir el código fuente.
+
+3. Calidad de la presentación
+	- Ajustarse a lineamientos de "LA PRESENTACION" (tiempo, no tan textual, etc.)
+	- Creatividad de la presentación (Véndanme que realmente le pusieron ganas a la presentación)
+	- Sección de preguntas (A cada integrante se les preguntará individualmente)

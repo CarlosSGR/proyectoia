@@ -1,0 +1,29 @@
+links GitHub ia
+https://github.com/sebastianmoctezuma/ProyectoIASistemaExperto.git
+https://github.com/sebastianmoctezuma/ProyectoIA.git
+
+Descripción general proyecto
+Sistema experto: ¿Abrir negocio?
+
+👉 Idea: apoyo a decisiones
+
+🔢 Variables
+
+* capital
+* competencia (alta/media/baja)
+* ubicacion (buena/mala)
+* demanda
+* costos
+* experiencia
+
+⚙️ Lógica
+
+* IF alta demanda + baja competencia → viable
+* IF poco capital + costos altos → riesgo alto
+
+📤 Output
+
+* “Viable / Riesgoso / No recomendable”
+* razones
+
+🔥 Conecta con negocios → suma puntos
